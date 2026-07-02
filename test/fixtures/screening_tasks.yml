@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  external_id: MyString
+  tool: MyString
+  status: MyString
+  attempts: 1
+  payload: MyText
+  result: MyText
+
+two:
+  external_id: MyString
+  tool: MyString
+  status: MyString
+  attempts: 1
+  payload: MyText
+  result: MyText
